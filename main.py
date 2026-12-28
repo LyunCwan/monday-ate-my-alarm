@@ -1,12 +1,12 @@
 """Monday Ate My Alarm: Your Funniest One-Line Excuse: one line.
 
-Push v2 after round1 1,203/2,603, round2 29 Dec 01:04 WIB: hostage-coffee chain was flat; snooze-as-manager plus keys in witness protection is tighter with two punches.
+Push v3, final 29 Dec 18:05 WIB (round1 1,203/2,603): snooze-manager premise replaced by swallowed-weekend wrapper + unread emails + 9 a.m. meeting, concrete Monday detail.
 """
 
 import os
 
-TEXT = "Monday didn't eat my alarm — it promoted my snooze button to manager and my keys to witness protection."
-# gate: one line, verified locally 103/160 chars
+TEXT = "Monday didn't eat my alarm; it swallowed the whole weekend and left me the wrapper, two unread emails, and a 9 a.m. meeting."
+# gate: one line, verified locally 124/160 chars
 
 
 def main() -> None:
